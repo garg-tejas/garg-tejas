@@ -10,17 +10,22 @@ Right now I'm deep into agentic systems, LLM post-training, and multi-agent RL.
 
 ## What I've been building
 
+**Start here:**
+- Do recent ML papers' repos still install? An audit in disposable sandboxes over random samples of cs.LG / cs.CL papers: for author-linked repos, dependencies installed for 48% from 2023 (13/27) vs 94% from 2026 (29/31). The best of three small models repaired 24/50 broken repos ([RepairGym](https://github.com/garg-tejas/repairGym))
+- Teaching Mistral-7B to reason with GRPO. ZS 41% → SFT 45% → GRPO 52% on GSM8K ([experiment](https://github.com/garg-tejas/teaching-mistral-to-think)). Full 1,319-problem test set, trained on a single 24GB GPU
+- Multi-agent dispatch system for a 20-node city POMDP. GRPO on Qwen3-4B, adversarial curriculum, radio delays, ghost calls ([DispatchR](https://github.com/garg-tejas/dispatchR)). Three-person hackathon team project; a later audit found the reward let a policy score +0.60 while every patient died, now -1.64
+- Prompt versioning + eval platform with A/B testing and LLM-as-judge scoring ([PromptLab](https://github.com/garg-tejas/prompt-lab)). Paired statistical comparison of runs, a CI eval gate, and a pipeline tested by killing workers mid-run
+
 **Agents & RL:**
-- Multi-agent dispatch system for a 20-node city POMDP. GRPO on Qwen3-4B, adversarial curriculum, radio delays, ghost calls ([DispatchR](https://github.com/garg-tejas/dispatchR))
 - Multi-agent research assistant. LangGraph pipelines over arXiv + Semantic Scholar ([ArXiv Scout](https://github.com/garg-tejas/arxiv-scout))
-- Prompt versioning + eval platform with A/B testing and LLM-as-judge scoring ([PromptLab](https://github.com/garg-tejas/prompt-lab))
+- Environment where an LLM agent investigates log anomalies from a shell sandboxed with Landlock, graded on what broke, which service and when. 72 escape attempts in the test suite ([log-anomaly-openenv](https://github.com/garg-tejas/log-anomaly-openenv))
 
 **Research:**
 - XAI framework for diffusion-based medical classifiers. Interpretability across 1000 denoising timesteps ([repo](https://github.com/garg-tejas/xai-diffusion-based-models))
 - DiffMIC-v2 from scratch. Diabetic retinopathy grading with dual-granularity conditioning, 84.1% on APTOS-2019 ([repo](https://github.com/garg-tejas/diffmic-from-scratch))
-- Teaching Mistral-7B to reason with GRPO. ZS 41% → SFT 45% → GRPO 52% on GSM8K ([experiment](https://github.com/garg-tejas/teaching-mistral-to-think))
 
 **Systems:**
+- Sales call intelligence with streamed transcription, speaker diarization and Q&A over the transcript. Hybrid search with speaker labels lifts MRR from 0.620 to 0.670 on 244 QMSum questions ([SalesLens](https://github.com/garg-tejas/sales-lens))
 - RAG-based CS interview prep platform. Structured output pipeline, offline eval cut malformed JSON from ~12% to <1% ([Recall.cs](https://github.com/garg-tejas/recall-cs))
 - Real-time PPE compliance monitoring. Event-driven, EMA fusion, stable under occlusion ([SentinelVision](https://github.com/garg-tejas/lab-safety-monitor))
 - NL→SQL with chain-of-thought reasoning, 78% execution accuracy on Spider ([NL2SQL](https://github.com/garg-tejas/nl2sql))
