@@ -26,7 +26,7 @@ Right now I'm deep into agentic systems, LLM post-training, and multi-agent RL.
 
 **Systems:**
 - Sales call intelligence with streamed transcription, speaker diarization and Q&A over the transcript. Hybrid search with speaker labels lifts MRR from 0.620 to 0.670 on 244 QMSum questions ([SalesLens](https://github.com/garg-tejas/sales-lens))
-- RAG-based CS interview prep platform. Structured output pipeline, offline eval cut malformed JSON from ~12% to <1% ([Recall.cs](https://github.com/garg-tejas/recall-cs))
+- RAG-based CS interview prep platform. Structured output pipeline; found a vector index returning only 15.5% of the true top-20 matches and replaced it with one that finds 99.1% ([Recall.cs](https://github.com/garg-tejas/recall-cs))
 - Real-time PPE compliance monitoring. Event-driven, EMA fusion, stable under occlusion ([SentinelVision](https://github.com/garg-tejas/lab-safety-monitor))
 - NL→SQL with read-only and schema checks, 82.6% execution accuracy on 1,034 Spider dev questions (DeepSeek V4.1 Flash) ([NL2SQL](https://github.com/garg-tejas/nl2sql))
 - Medical report parser with dual OCR + Gemini pipeline ([BloodParser](https://github.com/garg-tejas/blood-report-parser))
