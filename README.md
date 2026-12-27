@@ -79,4 +79,4 @@ Right now I'm deep into agentic systems, LLM post-training, and multi-agent RL.
 
 [tejas@tejasgarg.in](mailto:tejas@tejasgarg.in) • [Portfolio](https://tejasgarg.in) • [LinkedIn](https://linkedin.com/in/tejas-garg)
 
-<sub>📍 Nagpur • IIIT Nagpur '27</sub>
+<sub>📍 Bangalore • IIIT Nagpur '27</sub>
