@@ -12,12 +12,12 @@ Right now I'm deep into agentic systems, LLM post-training, and multi-agent RL.
 
 **Start here:**
 - Do recent ML papers' repos still install? An audit in disposable sandboxes over random samples of cs.LG / cs.CL papers: for author-linked repos, dependencies installed for 48% from 2023 (13/27) vs 94% from 2026 (29/31). Over three runs each, seven models repaired 18.0 to 28.3 of 50 broken repos on average, 6.3 to 18.0 when declared versions must be kept ([RepairGym](https://github.com/garg-tejas/repairGym))
-- Teaching Mistral-7B to reason with GRPO. ZS 41% → SFT 45% → GRPO 52% on GSM8K ([experiment](https://github.com/garg-tejas/teaching-mistral-to-think)). Full 1,319-problem test set, trained on a single 24GB GPU. A second study compares GRPO and GSPO on Qwen3-0.6B: GRPO raised MATH-500 pass@1 from 27.6% to 46.4%, GSPO to 44.5%
-- Multi-agent dispatch system for a 20-node city POMDP. GRPO on Qwen3-4B, adversarial curriculum, radio delays, ghost calls ([DispatchR](https://github.com/garg-tejas/dispatchR)). Three-person hackathon team project; a later audit found the reward let a policy score +0.60 while every patient died, now -1.64
+- Teaching Mistral-7B to reason with GRPO. ZS 41% → SFT 45% → GRPO 52% on GSM8K ([experiment](https://github.com/garg-tejas/teaching-mistral-to-think)). Full 1,319-problem test set, trained on a single 24GB GPU. A second study compares GRPO and GSPO on Qwen3-0.6B: GRPO raised MATH-500 pass@1 from 27.6% to 46.4%, GSPO to 44.5%, mostly by finding solutions more often rather than solving new problems
+- Emergency-dispatch environment where one LLM agent runs six units, as a 20-node city POMDP. GRPO on Qwen3-4B, adversarial curriculum, radio delays, ghost calls ([DispatchR](https://github.com/garg-tejas/dispatchR)). Three-person hackathon team project; a later audit found the reward let a policy score +0.60 while every patient died, now -1.64
 - Prompt versioning + eval platform with A/B testing and LLM-as-judge scoring ([PromptLab](https://github.com/garg-tejas/prompt-lab)). Paired statistical comparison of runs, a CI eval gate, and a pipeline tested by killing workers mid-run
 
 **Agents & RL:**
-- Multi-agent research assistant. LangGraph pipelines over arXiv + Semantic Scholar ([ArXiv Scout](https://github.com/garg-tejas/arxiv-scout))
+- Research assistant that drafts a survey from a topic or one paper. LangGraph pipelines over arXiv + Semantic Scholar, with every citation checked in code ([ArXiv Scout](https://github.com/garg-tejas/arxiv-scout))
 - Environment where an LLM agent investigates log anomalies from a shell sandboxed with Landlock, graded on what broke, which service and when. 72 escape attempts in the test suite ([log-anomaly-openenv](https://github.com/garg-tejas/log-anomaly-openenv))
 
 **Research:**
@@ -27,12 +27,12 @@ Right now I'm deep into agentic systems, LLM post-training, and multi-agent RL.
 **Systems:**
 - Sales call intelligence with streamed transcription, speaker diarization and Q&A over the transcript. Hybrid search with speaker labels lifts MRR from 0.620 to 0.670 on 244 QMSum questions ([SalesLens](https://github.com/garg-tejas/sales-lens))
 - RAG-based CS interview prep platform. Structured output pipeline; found a vector index returning only 15.5% of the true top-20 matches and replaced it with one that finds 99.1% ([Recall.cs](https://github.com/garg-tejas/recall-cs))
-- Real-time PPE compliance monitoring. Event-driven, EMA fusion, stable under occlusion ([SentinelVision](https://github.com/garg-tejas/lab-safety-monitor))
+- Real-time PPE compliance monitoring. Event-driven, with EMA fusion and hysteresis to ride out missed detections: event precision 0.04 → 0.85 under simulated light noise ([SentinelVision](https://github.com/garg-tejas/lab-safety-monitor))
 - NL→SQL with read-only and schema checks, 82.6% execution accuracy on 1,034 Spider dev questions (DeepSeek V4.1 Flash) ([NL2SQL](https://github.com/garg-tejas/nl2sql))
-- Medical report parser with dual OCR + Gemini pipeline ([BloodParser](https://github.com/garg-tejas/blood-report-parser))
+- Medical report parser with Gemini vision, OCR + Gemini and on-device paths. Code recomputes every High/Low/Normal instead of trusting the model ([BloodParser](https://github.com/garg-tejas/blood-report-parser))
 
 **For myself:**
-- Knowledge curation tool with contradiction detection. Because saving tabs isn't the same as learning ([Noesis](https://github.com/garg-tejas/noesis))
+- Knowledge curation tool with contradiction detection, where every conflict must quote both sources word for word. Because saving tabs isn't the same as learning ([Noesis](https://github.com/garg-tejas/noesis))
 
 ---
 
